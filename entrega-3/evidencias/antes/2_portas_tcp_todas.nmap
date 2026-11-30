@@ -1,0 +1,14 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:26:09 2026 as: nmap -sS -p- -n -Pn -T4 --min-rate 1000 --max-retries 2 --reason -oA /tmp/teste_zip/entrega3/evidencias/antes/2_portas_tcp_todas 192.168.56.10
+Nmap scan report for 192.168.56.10
+Host is up, received arp-response (0.0000020s latency).
+Not shown: 65529 closed tcp ports (reset)
+PORT     STATE SERVICE  REASON
+21/tcp   open  ftp      syn-ack ttl 64
+22/tcp   open  ssh      syn-ack ttl 64
+80/tcp   open  http     syn-ack ttl 64
+5000/tcp open  upnp     syn-ack ttl 64
+6379/tcp open  redis    syn-ack ttl 64
+8000/tcp open  http-alt syn-ack ttl 64
+MAC Address: 42:F0:B6:F4:0A:FB (Unknown)
+
+# Nmap done at Mon Nov 30 07:26:09 2026 -- 1 IP address (1 host up) scanned in 0.70 seconds

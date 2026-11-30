@@ -1,0 +1,4 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:26:09 2026 as: nmap -sV -sC -O -n -Pn -p 21,22,80,5000,6379,8000 --reason -oA /tmp/teste_zip/entrega3/evidencias/antes/3_servicos_versoes 192.168.56.10
+Host: 192.168.56.10 ()	Status: Up
+Host: 192.168.56.10 ()	Ports: 21/open/tcp//ftp//vsftpd 3.0.5/, 22/open/tcp//ssh//OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 (Ubuntu Linux; protocol 2.0)/, 80/open/tcp//http//nginx 1.24.0 (Ubuntu)/, 5000/open/tcp//upnp?///, 6379/open/tcp//redis//Redis key-value store 7.0.15/, 8000/open/tcp//http//SimpleHTTPServer 0.6 (Python 3.13.18)/	Seq Index: 236	IP ID Seq: All zeros
+# Nmap done at Mon Nov 30 07:27:46 2026 -- 1 IP address (1 host up) scanned in 96.67 seconds

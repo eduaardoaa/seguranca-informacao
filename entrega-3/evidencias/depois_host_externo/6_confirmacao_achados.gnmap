@@ -1,0 +1,4 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:33:18 2026 as: nmap -n -Pn -p 21,80,5000,6379,8000 --script ftp-anon,redis-info,http-headers,http-title,http-ls,http-enum -oA /tmp/teste_zip/entrega3/evidencias/depois_host_externo/6_confirmacao_achados 192.168.56.10
+Host: 192.168.56.10 ()	Status: Up
+Host: 192.168.56.10 ()	Ports: 21/filtered/tcp//ftp///, 80/open/tcp//http///, 5000/filtered/tcp//upnp///, 6379/filtered/tcp//redis///, 8000/filtered/tcp//http-alt///
+# Nmap done at Mon Nov 30 07:33:24 2026 -- 1 IP address (1 host up) scanned in 6.48 seconds

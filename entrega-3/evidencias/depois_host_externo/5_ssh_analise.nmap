@@ -1,0 +1,9 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:33:17 2026 as: nmap -p 22 -n -Pn --script ssh2-enum-algos,ssh-auth-methods,ssh-hostkey --script-args ssh.user=deploy -oA /tmp/teste_zip/entrega3/evidencias/depois_host_externo/5_ssh_analise 192.168.56.10
+Nmap scan report for 192.168.56.10
+Host is up (0.000048s latency).
+
+PORT   STATE    SERVICE
+22/tcp filtered ssh
+MAC Address: 42:F0:B6:F4:0A:FB (Unknown)
+
+# Nmap done at Mon Nov 30 07:33:17 2026 -- 1 IP address (1 host up) scanned in 0.38 seconds

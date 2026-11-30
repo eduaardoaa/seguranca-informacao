@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# chaves SSH geradas para o laboratório nunca vão para o repositório
+lab_ed25519
+*.pem

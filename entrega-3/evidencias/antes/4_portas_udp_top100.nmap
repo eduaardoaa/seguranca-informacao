@@ -1,0 +1,21 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:27:46 2026 as: nmap -sU --top-ports 100 -n -Pn -T4 --max-retries 2 --reason -oA /tmp/teste_zip/entrega3/evidencias/antes/4_portas_udp_top100 192.168.56.10
+Warning: 192.168.56.10 giving up on port because retransmission cap hit (2).
+Nmap scan report for 192.168.56.10
+Host is up, received arp-response (0.00011s latency).
+Not shown: 88 open|filtered udp ports (no-response)
+PORT      STATE  SERVICE      REASON
+7/udp     closed echo         port-unreach ttl 64
+443/udp   closed https        port-unreach ttl 64
+996/udp   closed vsinet       port-unreach ttl 64
+1028/udp  closed ms-lsa       port-unreach ttl 64
+1433/udp  closed ms-sql-s     port-unreach ttl 64
+1718/udp  closed h225gatedisc port-unreach ttl 64
+2048/udp  closed dls-monitor  port-unreach ttl 64
+4444/udp  closed krb524       port-unreach ttl 64
+9200/udp  closed wap-wsp      port-unreach ttl 64
+49153/udp closed unknown      port-unreach ttl 64
+49186/udp closed unknown      port-unreach ttl 64
+49188/udp closed unknown      port-unreach ttl 64
+MAC Address: 42:F0:B6:F4:0A:FB (Unknown)
+
+# Nmap done at Mon Nov 30 07:27:54 2026 -- 1 IP address (1 host up) scanned in 8.44 seconds

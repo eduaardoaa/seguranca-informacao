@@ -1,0 +1,11 @@
+-Nmap 7.94SVN scan initiated Mon Nov 30 07:26:09 2026 as: nmap -sS -p- -n -Pn -T4 --min-rate 1000 --max-retries 2 --reason -oA /tmp/teste_zip/entrega3/evidencias/antes/2_portas_tcp_todas 192.168.56.10
++Nmap 7.94SVN scan initiated Mon Nov 30 07:28:09 2026 as: nmap -sS -p- -n -Pn -T4 --min-rate 1000 --max-retries 2 --reason -oA /tmp/teste_zip/entrega3/evidencias/depois/2_portas_tcp_todas 192.168.56.10
+
+ 192.168.56.10, 42:F0:B6:F4:0A:FB:
+-Not shown: 65529 closed ports
++Not shown: 65533 filtered ports
+ PORT     STATE SERVICE  VERSION
+-21/tcp   open  ftp
+-5000/tcp open  upnp
+-6379/tcp open  redis
+-8000/tcp open  http-alt

@@ -1,0 +1,20 @@
+table inet filtro {
+	chain entrada {
+		type filter hook input priority filter; policy drop;
+		ct state established,related accept
+		ct state invalid drop
+		iif "lo" accept
+		meta l4proto { icmp, ipv6-icmp } accept
+		ip saddr 192.168.56.0/24 tcp dport 80 accept
+		ip saddr 192.168.56.1 tcp dport 22 ct state new limit rate 20/minute burst 20 packets accept
+		log prefix "nft-drop: " level info limit rate 5/minute burst 5 packets
+	}
+
+	chain encaminhamento {
+		type filter hook forward priority filter; policy drop;
+	}
+
+	chain saida {
+		type filter hook output priority filter; policy accept;
+	}
+}

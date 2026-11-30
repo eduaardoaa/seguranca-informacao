@@ -1,0 +1,18 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:32:59 2026 as: nmap -sV -sC -O -n -Pn -p 80 --reason -oA /tmp/teste_zip/entrega3/evidencias/depois_host_externo/3_servicos_versoes 192.168.56.10
+Nmap scan report for 192.168.56.10
+Host is up, received arp-response (0.000096s latency).
+
+PORT   STATE SERVICE REASON         VERSION
+80/tcp open  http    syn-ack ttl 64 nginx
+|_http-title: Site doesn't have a title (text/html; charset=utf-8).
+MAC Address: 42:F0:B6:F4:0A:FB (Unknown)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose|specialized|storage-misc
+Running (JUST GUESSING): Linux 5.X|3.X|4.X|2.6.X (91%), Crestron 2-Series (86%), HP embedded (85%)
+OS CPE: cpe:/o:linux:linux_kernel:5 cpe:/o:crestron:2_series cpe:/o:linux:linux_kernel:3 cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:2.6 cpe:/h:hp:p2000_g3
+Aggressive OS guesses: Linux 5.3 - 5.4 (91%), Crestron XPanel control system (86%), Linux 3.10 - 4.11 (86%), Linux 3.2 - 4.9 (86%), Linux 3.8 (86%), Linux 3.2 (86%), Linux 2.6.32 - 3.10 (85%), Linux 4.15 - 5.8 (85%), Linux 5.0 - 5.4 (85%), Linux 5.4 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 1 hop
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Nov 30 07:33:14 2026 -- 1 IP address (1 host up) scanned in 15.18 seconds

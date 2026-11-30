@@ -1,0 +1,10 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:31:31 2026 as: nmap -sn -n -oA /tmp/teste_zip/entrega3/evidencias/depois_host_externo/1_descoberta_hosts 192.168.56.0/24
+Nmap scan report for 192.168.56.1
+Host is up (0.000041s latency).
+MAC Address: 2A:CA:90:98:E9:9F (Unknown)
+Nmap scan report for 192.168.56.10
+Host is up (0.000031s latency).
+MAC Address: 42:F0:B6:F4:0A:FB (Unknown)
+Nmap scan report for 192.168.56.50
+Host is up.
+# Nmap done at Mon Nov 30 07:31:33 2026 -- 256 IP addresses (3 hosts up) scanned in 1.97 seconds

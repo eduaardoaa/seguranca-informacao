@@ -1,0 +1,52 @@
+Validação manual - alvo 192.168.56.10 - 2026-11-30 07:31:01 -0300
+
+### FTP anônimo (porta 21)
+$ curl -s --max-time 5 ftp://192.168.56.10/ --user anonymous:teste@lab
+(código de saída: 28)
+
+### Servidor de arquivos (8000)
+$ curl -s --max-time 5 http://192.168.56.10:8000/.env
+(código de saída: 28)
+
+### Redis sem senha (6379)
+$ redis-cli -h 192.168.56.10 -p 6379 INFO server | head -5
+(código de saída: 124)
+
+### Flask em modo debug (5000)
+$ curl -s -o /dev/null -w 'Sem Host forjado: HTTP %{http_code}\n' --max-time 5 http://192.168.56.10:5000/console; curl -s --max-time 5 -H 'Host: 127.0.0.1:5000' http://192.168.56.10:5000/console | grep -oE '<title>[^<]+</title>|Console Locked' | sed 's/^/Com Host forjado: /'
+Sem Host forjado: HTTP 000
+(código de saída: 124)
+
+### Cabeçalhos HTTP (80)
+$ curl -sI --max-time 5 http://192.168.56.10/
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 30 Nov 2026 10:31:31 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 109
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: no-referrer
+Content-Security-Policy: default-src 'self'
+
+(código de saída: 0)
+
+### SSH aceita senha? (22)
+$ sshpass -p deploy123 ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -o ConnectTimeout=5 deploy@192.168.56.10 'echo LOGIN_POR_SENHA_ACEITO'
+Warning: Permanently added '192.168.56.10' (ED25519) to the list of known hosts.
+deploy@192.168.56.10: Permission denied (publickey).
+(código de saída: 255)
+
+### SSH com chave pública do admin (22)
+$ ssh -i /tmp/teste_zip/lab_key -o BatchMode=yes -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ConnectTimeout=5 deploy@192.168.56.10 'echo LOGIN_POR_CHAVE_OK; id'
+Warning: Permanently added '192.168.56.10' (ED25519) to the list of known hosts.
+LOGIN_POR_CHAVE_OK
+uid=30033(deploy) gid=30033(deploy) groups=30033(deploy)
+(código de saída: 0)
+
+### SSH como root com a mesma chave (22)
+$ ssh -i /tmp/teste_zip/lab_key -o BatchMode=yes -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ConnectTimeout=5 root@192.168.56.10 true
+Warning: Permanently added '192.168.56.10' (ED25519) to the list of known hosts.
+root@192.168.56.10: Permission denied (publickey).
+(código de saída: 255)

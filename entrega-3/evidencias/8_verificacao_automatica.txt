@@ -1,0 +1,18 @@
+== Estado inicial (antes) ==
+OK      Portas TCP abertas antes (21,22,80,5000,6379,8000)
+OK      FTP anônimo detectado pelo Nmap
+OK      SSH aceitava senha
+OK      Login SSH por senha funcionava
+OK      .env exposto na porta 8000
+== Após o hardening, visto pela máquina de administração ==
+OK      Portas TCP abertas depois (admin) (22,80)
+OK      SSH só aceita chave pública
+OK      SSH não oferece mais senha
+OK      Login por senha negado
+OK      Login por chave funciona
+OK      nginx não expõe mais a versão
+OK      .env não é mais acessível
+== Após o hardening, visto por um host comum da rede ==
+OK      Portas TCP abertas depois (host comum) (80)
+
+RESULTADO: todas as verificações passaram.

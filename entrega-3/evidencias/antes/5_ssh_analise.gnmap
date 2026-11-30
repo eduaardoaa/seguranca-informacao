@@ -1,0 +1,4 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:27:54 2026 as: nmap -p 22 -n -Pn --script ssh2-enum-algos,ssh-auth-methods,ssh-hostkey --script-args ssh.user=deploy -oA /tmp/teste_zip/entrega3/evidencias/antes/5_ssh_analise 192.168.56.10
+Host: 192.168.56.10 ()	Status: Up
+Host: 192.168.56.10 ()	Ports: 22/open/tcp//ssh///
+# Nmap done at Mon Nov 30 07:27:55 2026 -- 1 IP address (1 host up) scanned in 0.30 seconds

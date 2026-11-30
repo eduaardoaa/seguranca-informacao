@@ -1,0 +1,26 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:33:18 2026 as: nmap -n -Pn -p 21,80,5000,6379,8000 --script ftp-anon,redis-info,http-headers,http-title,http-ls,http-enum -oA /tmp/teste_zip/entrega3/evidencias/depois_host_externo/6_confirmacao_achados 192.168.56.10
+Nmap scan report for 192.168.56.10
+Host is up (0.000037s latency).
+
+PORT     STATE    SERVICE
+21/tcp   filtered ftp
+80/tcp   open     http
+|_http-title: Site doesn't have a title (text/html; charset=utf-8).
+| http-headers: 
+|   Server: nginx
+|   Date: Mon, 30 Nov 2026 10:33:19 GMT
+|   Content-Type: text/html; charset=utf-8
+|   Content-Length: 109
+|   Connection: close
+|   X-Content-Type-Options: nosniff
+|   X-Frame-Options: DENY
+|   Referrer-Policy: no-referrer
+|   Content-Security-Policy: default-src 'self'
+|   
+|_  (Request type: HEAD)
+5000/tcp filtered upnp
+6379/tcp filtered redis
+8000/tcp filtered http-alt
+MAC Address: 42:F0:B6:F4:0A:FB (Unknown)
+
+# Nmap done at Mon Nov 30 07:33:24 2026 -- 1 IP address (1 host up) scanned in 6.48 seconds

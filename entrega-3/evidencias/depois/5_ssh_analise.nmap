@@ -1,0 +1,34 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:30:49 2026 as: nmap -p 22 -n -Pn --script ssh2-enum-algos,ssh-auth-methods,ssh-hostkey --script-args ssh.user=deploy -oA /tmp/teste_zip/entrega3/evidencias/depois/5_ssh_analise 192.168.56.10
+Nmap scan report for 192.168.56.10
+Host is up (0.000046s latency).
+
+PORT   STATE SERVICE
+22/tcp open  ssh
+|_ssh-hostkey: ERROR: Script execution failed (use -d to debug)
+| ssh2-enum-algos: 
+|   kex_algorithms: (5)
+|       sntrup761x25519-sha512@openssh.com
+|       curve25519-sha256
+|       curve25519-sha256@libssh.org
+|       ext-info-s
+|       kex-strict-s-v00@openssh.com
+|   server_host_key_algorithms: (3)
+|       rsa-sha2-512
+|       rsa-sha2-256
+|       ssh-ed25519
+|   encryption_algorithms: (3)
+|       chacha20-poly1305@openssh.com
+|       aes256-gcm@openssh.com
+|       aes128-gcm@openssh.com
+|   mac_algorithms: (2)
+|       hmac-sha2-512-etm@openssh.com
+|       hmac-sha2-256-etm@openssh.com
+|   compression_algorithms: (2)
+|       none
+|_      zlib@openssh.com
+| ssh-auth-methods: 
+|   Supported authentication methods: 
+|_    publickey
+MAC Address: 42:F0:B6:F4:0A:FB (Unknown)
+
+# Nmap done at Mon Nov 30 07:30:54 2026 -- 1 IP address (1 host up) scanned in 5.30 seconds

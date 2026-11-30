@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.94SVN scan initiated Mon Nov 30 07:30:54 2026 as: nmap -n -Pn -p 21,80,5000,6379,8000 -&#45;script ftp-anon,redis-info,http-headers,http-title,http-ls,http-enum -oA /tmp/teste_zip/entrega3/evidencias/depois/6_confirmacao_achados 192.168.56.10 -->
+<nmaprun scanner="nmap" args="nmap -n -Pn -p 21,80,5000,6379,8000 -&#45;script ftp-anon,redis-info,http-headers,http-title,http-ls,http-enum -oA /tmp/teste_zip/entrega3/evidencias/depois/6_confirmacao_achados 192.168.56.10" start="1796034654" startstr="Mon Nov 30 07:30:54 2026" version="7.94SVN" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="5" services="21,80,5000,6379,8000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.10" addrtype="ipv4"/>
+<address addr="42:F0:B6:F4:0A:FB" addrtype="mac"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1796034654" endtime="1796034661"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.10" addrtype="ipv4"/>
+<address addr="42:F0:B6:F4:0A:FB" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="21"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="ftp" method="table" conf="3"/></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" method="table" conf="3"/><script id="http-title" output="Site doesn&apos;t have a title (text/html; charset=utf-8)."></script><script id="http-headers" output="&#xa;  Server: nginx&#xa;  Date: Mon, 30 Nov 2026 10:30:56 GMT&#xa;  Content-Type: text/html; charset=utf-8&#xa;  Content-Length: 109&#xa;  Connection: close&#xa;  X-Content-Type-Options: nosniff&#xa;  X-Frame-Options: DENY&#xa;  Referrer-Policy: no-referrer&#xa;  Content-Security-Policy: default-src &apos;self&apos;&#xa;  &#xa;  (Request type: HEAD)&#xa;"/></port>
+<port protocol="tcp" portid="5000"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="upnp" method="table" conf="3"/></port>
+<port protocol="tcp" portid="6379"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="redis" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8000"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="http-alt" method="table" conf="3"/></port>
+</ports>
+<times srtt="54" rttvar="3755" to="100000"/>
+</host>
+<runstats><finished time="1796034661" timestr="Mon Nov 30 07:31:01 2026" summary="Nmap done at Mon Nov 30 07:31:01 2026; 1 IP address (1 host up) scanned in 6.42 seconds" elapsed="6.42" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

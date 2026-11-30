@@ -1,0 +1,6 @@
+[2026-11-30 07:28:07 -0300] nmap -sn -n 192.168.56.0/24 -oA /tmp/teste_zip/entrega3/evidencias/depois/1_descoberta_hosts
+[2026-11-30 07:28:09 -0300] nmap -sS -p- -n -Pn -T4 --min-rate 1000 --max-retries 2 --reason 192.168.56.10 -oA /tmp/teste_zip/entrega3/evidencias/depois/2_portas_tcp_todas
+[2026-11-30 07:30:11 -0300] nmap -sV -sC -O -n -Pn -p 22,80 --reason 192.168.56.10 -oA /tmp/teste_zip/entrega3/evidencias/depois/3_servicos_versoes
+[2026-11-30 07:30:46 -0300] nmap -sU --top-ports 100 -n -Pn -T4 --max-retries 2 --reason 192.168.56.10 -oA /tmp/teste_zip/entrega3/evidencias/depois/4_portas_udp_top100
+[2026-11-30 07:30:49 -0300] nmap -p 22 -n -Pn --script ssh2-enum-algos,ssh-auth-methods,ssh-hostkey --script-args ssh.user=deploy 192.168.56.10 -oA /tmp/teste_zip/entrega3/evidencias/depois/5_ssh_analise
+[2026-11-30 07:30:54 -0300] nmap -n -Pn -p 21,80,5000,6379,8000 --script ftp-anon,redis-info,http-headers,http-title,http-ls,http-enum 192.168.56.10 -oA /tmp/teste_zip/entrega3/evidencias/depois/6_confirmacao_achados

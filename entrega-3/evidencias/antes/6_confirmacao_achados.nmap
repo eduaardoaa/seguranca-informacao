@@ -1,0 +1,50 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:27:55 2026 as: nmap -n -Pn -p 21,80,5000,6379,8000 --script ftp-anon,redis-info,http-headers,http-title,http-ls,http-enum -oA /tmp/teste_zip/entrega3/evidencias/antes/6_confirmacao_achados 192.168.56.10
+Nmap scan report for 192.168.56.10
+Host is up (0.000032s latency).
+
+PORT     STATE SERVICE
+21/tcp   open  ftp
+| ftp-anon: Anonymous FTP login allowed (FTP code 230)
+|_-rw-r--r--    1 0        0              44 Nov 30 10:26 LEIA-ME.txt
+80/tcp   open  http
+| http-headers: 
+|   Server: nginx/1.24.0 (Ubuntu)
+|   Date: Mon, 30 Nov 2026 10:27:55 GMT
+|   Content-Type: text/html
+|   Content-Length: 615
+|   Last-Modified: Wed, 25 Nov 2026 10:47:31 GMT
+|   Connection: close
+|   ETag: "6b06bcc3-267"
+|   Accept-Ranges: bytes
+|   
+|_  (Request type: HEAD)
+|_http-title: Welcome to nginx!
+5000/tcp open  upnp
+6379/tcp open  redis
+| redis-info: 
+|   Version: 7.0.15
+|   Operating System: Linux 6.18.44-fc-v880 x86_64
+|   Architecture: 64 bits
+|   Process ID: 331
+|   Used CPU (sys): 0.091306
+|   Used CPU (user): 0.099929
+|   Connected clients: 1
+|   Connected slaves: 0
+|   Used memory: 919.45K
+|   Role: master
+|   Bind addresses: 
+|     0.0.0.0
+|   Client connections: 
+|_    192.168.56.1
+8000/tcp open  http-alt
+|_http-title: Directory listing for /
+| http-headers: 
+|   Server: SimpleHTTP/0.6 Python/3.13.18
+|   Date: Mon, 30 Nov 2026 10:27:55 GMT
+|   Content-type: text/html; charset=utf-8
+|   Content-Length: 277
+|   
+|_  (Request type: HEAD)
+MAC Address: 42:F0:B6:F4:0A:FB (Unknown)
+
+# Nmap done at Mon Nov 30 07:28:03 2026 -- 1 IP address (1 host up) scanned in 8.62 seconds

@@ -1,0 +1,51 @@
+Validação manual - alvo 192.168.56.10 - 2026-11-30 07:28:03 -0300
+
+### FTP anônimo (porta 21)
+$ curl -s --max-time 5 ftp://192.168.56.10/ --user anonymous:teste@lab
+-rw-r--r--    1 0        0              44 Nov 30 10:26 LEIA-ME.txt
+(código de saída: 0)
+
+### Servidor de arquivos (8000)
+$ curl -s --max-time 5 http://192.168.56.10:8000/.env
+# Valores fictícios criados para o laboratório
+DB_HOST=127.0.0.1
+DB_USER=app_homolog
+DB_PASSWORD=senha_ficticia_lab_123
+REDIS_URL=redis://192.168.56.10:6379/0
+(código de saída: 0)
+
+### Redis sem senha (6379)
+$ redis-cli -h 192.168.56.10 -p 6379 INFO server | head -5
+# Server
+redis_version:7.0.15
+redis_git_sha1:00000000
+redis_git_dirty:0
+redis_build_id:d064f9f48c901a92
+(código de saída: 0)
+
+### Flask em modo debug (5000)
+$ curl -s -o /dev/null -w 'Sem Host forjado: HTTP %{http_code}\n' --max-time 5 http://192.168.56.10:5000/console; curl -s --max-time 5 -H 'Host: 127.0.0.1:5000' http://192.168.56.10:5000/console | grep -oE '<title>[^<]+</title>|Console Locked' | sed 's/^/Com Host forjado: /'
+Sem Host forjado: HTTP 400
+Com Host forjado: <title>Console // Werkzeug Debugger</title>
+Com Host forjado: Console Locked
+(código de saída: 0)
+
+### Cabeçalhos HTTP (80)
+$ curl -sI --max-time 5 http://192.168.56.10/
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Mon, 30 Nov 2026 10:28:04 GMT
+Content-Type: text/html
+Content-Length: 615
+Last-Modified: Wed, 25 Nov 2026 10:47:31 GMT
+Connection: keep-alive
+ETag: "6b06bcc3-267"
+Accept-Ranges: bytes
+
+(código de saída: 0)
+
+### SSH aceita senha? (22)
+$ sshpass -p deploy123 ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -o ConnectTimeout=5 deploy@192.168.56.10 'echo LOGIN_POR_SENHA_ACEITO'
+Warning: Permanently added '192.168.56.10' (ED25519) to the list of known hosts.
+LOGIN_POR_SENHA_ACEITO
+(código de saída: 0)

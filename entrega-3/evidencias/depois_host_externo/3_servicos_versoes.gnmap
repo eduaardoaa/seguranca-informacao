@@ -1,0 +1,4 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:32:59 2026 as: nmap -sV -sC -O -n -Pn -p 80 --reason -oA /tmp/teste_zip/entrega3/evidencias/depois_host_externo/3_servicos_versoes 192.168.56.10
+Host: 192.168.56.10 ()	Status: Up
+Host: 192.168.56.10 ()	Ports: 80/open/tcp//http//nginx/	Seq Index: 260	IP ID Seq: All zeros
+# Nmap done at Mon Nov 30 07:33:14 2026 -- 1 IP address (1 host up) scanned in 15.18 seconds

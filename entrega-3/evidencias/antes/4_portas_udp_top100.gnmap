@@ -1,0 +1,4 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:27:46 2026 as: nmap -sU --top-ports 100 -n -Pn -T4 --max-retries 2 --reason -oA /tmp/teste_zip/entrega3/evidencias/antes/4_portas_udp_top100 192.168.56.10
+Host: 192.168.56.10 ()	Status: Up
+Host: 192.168.56.10 ()	Ports: 7/closed/udp//echo///, 443/closed/udp//https///, 996/closed/udp//vsinet///, 1028/closed/udp//ms-lsa///, 1433/closed/udp//ms-sql-s///, 1718/closed/udp//h225gatedisc///, 2048/closed/udp//dls-monitor///, 4444/closed/udp//krb524///, 9200/closed/udp//wap-wsp///, 49153/closed/udp/////, 49186/closed/udp/////, 49188/closed/udp/////	Ignored State: open|filtered (88)
+# Nmap done at Mon Nov 30 07:27:54 2026 -- 1 IP address (1 host up) scanned in 8.44 seconds

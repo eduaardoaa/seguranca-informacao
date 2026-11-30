@@ -1,0 +1,5 @@
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                                                                        
+tcp   LISTEN 0      511          0.0.0.0:80        0.0.0.0:*    users:(("nginx",pid=2890,fd=5),("nginx",pid=2889,fd=5),("nginx",pid=339,fd=5))
+tcp   LISTEN 0      128          0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=2867,fd=3))                                                
+tcp   LISTEN 0      128        127.0.0.1:5000      0.0.0.0:*    users:(("python3",pid=2882,fd=3))                                             
+tcp   LISTEN 0      511        127.0.0.1:6379      0.0.0.0:*    users:(("redis-server",pid=2875,fd=6))                                        

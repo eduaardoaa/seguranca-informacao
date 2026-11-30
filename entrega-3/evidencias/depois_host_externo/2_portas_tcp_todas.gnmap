@@ -1,0 +1,4 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:31:33 2026 as: nmap -sS -p- -n -Pn -T4 --min-rate 1000 --max-retries 2 --reason -oA /tmp/teste_zip/entrega3/evidencias/depois_host_externo/2_portas_tcp_todas 192.168.56.10
+Host: 192.168.56.10 ()	Status: Up
+Host: 192.168.56.10 ()	Ports: 80/open/tcp//http///	Ignored State: filtered (65534)
+# Nmap done at Mon Nov 30 07:32:59 2026 -- 1 IP address (1 host up) scanned in 85.29 seconds

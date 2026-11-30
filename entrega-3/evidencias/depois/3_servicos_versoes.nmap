@@ -1,0 +1,17 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:30:11 2026 as: nmap -sV -sC -O -n -Pn -p 22,80 --reason -oA /tmp/teste_zip/entrega3/evidencias/depois/3_servicos_versoes 192.168.56.10
+Nmap scan report for 192.168.56.10
+Host is up, received arp-response (0.000080s latency).
+
+PORT   STATE SERVICE REASON         VERSION
+22/tcp open  ssh     syn-ack ttl 64 OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 (Ubuntu Linux; protocol 2.0)
+80/tcp open  http    syn-ack ttl 64 nginx
+|_http-title: Site doesn't have a title (text/html; charset=utf-8).
+MAC Address: 42:F0:B6:F4:0A:FB (Unknown)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Aggressive OS guesses: Fortinet FortiGate 100D firewall (98%), Fortinet FortiGate 1500D firewall (98%), Cisco Unified Communications Manager VoIP adapter (94%), Android 7.1.2 (Linux 3.10) (94%), DD-WRT v23 (Linux 2.4.36) (94%), Tomato 1.27 - 1.28 (Linux 2.4.20) (94%), Vyatta router (Linux 2.6.26) (94%), Linux 2.6.18 (94%), Linux 2.6.26 (PCLinuxOS) (94%), Linux 2.6.28 (94%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 1 hop
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Nov 30 07:30:46 2026 -- 1 IP address (1 host up) scanned in 34.51 seconds

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.94SVN scan initiated Mon Nov 30 07:27:55 2026 as: nmap -n -Pn -p 21,80,5000,6379,8000 -&#45;script ftp-anon,redis-info,http-headers,http-title,http-ls,http-enum -oA /tmp/teste_zip/entrega3/evidencias/antes/6_confirmacao_achados 192.168.56.10 -->
+<nmaprun scanner="nmap" args="nmap -n -Pn -p 21,80,5000,6379,8000 -&#45;script ftp-anon,redis-info,http-headers,http-title,http-ls,http-enum -oA /tmp/teste_zip/entrega3/evidencias/antes/6_confirmacao_achados 192.168.56.10" start="1796034475" startstr="Mon Nov 30 07:27:55 2026" version="7.94SVN" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="5" services="21,80,5000,6379,8000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.10" addrtype="ipv4"/>
+<address addr="42:F0:B6:F4:0A:FB" addrtype="mac"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1796034475" endtime="1796034483"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.10" addrtype="ipv4"/>
+<address addr="42:F0:B6:F4:0A:FB" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="21"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ftp" method="table" conf="3"/><script id="ftp-anon" output="Anonymous FTP login allowed (FTP code 230)&#xa;-rw-r-&#45;r-&#45;    1 0        0              44 Nov 30 10:26 LEIA-ME.txt"/></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" method="table" conf="3"/><script id="http-headers" output="&#xa;  Server: nginx/1.24.0 (Ubuntu)&#xa;  Date: Mon, 30 Nov 2026 10:27:55 GMT&#xa;  Content-Type: text/html&#xa;  Content-Length: 615&#xa;  Last-Modified: Wed, 25 Nov 2026 10:47:31 GMT&#xa;  Connection: close&#xa;  ETag: &quot;6b06bcc3-267&quot;&#xa;  Accept-Ranges: bytes&#xa;  &#xa;  (Request type: HEAD)&#xa;"/><script id="http-title" output="Welcome to nginx!"><elem key="title">Welcome to nginx!</elem>
+</script></port>
+<port protocol="tcp" portid="5000"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="upnp" method="table" conf="3"/></port>
+<port protocol="tcp" portid="6379"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="redis" version="7.0.15" extrainfo="64 bits" method="probed" conf="10"><cpe>cpe:/a:redis:redis:7.0.15</cpe></service><script id="redis-info" output="&#xa;  Version: 7.0.15&#xa;  Operating System: Linux 6.18.44-fc-v880 x86_64&#xa;  Architecture: 64 bits&#xa;  Process ID: 331&#xa;  Used CPU (sys): 0.091306&#xa;  Used CPU (user): 0.099929&#xa;  Connected clients: 1&#xa;  Connected slaves: 0&#xa;  Used memory: 919.45K&#xa;  Role: master&#xa;  Bind addresses: &#xa;    0.0.0.0&#xa;  Client connections: &#xa;    192.168.56.1"><elem key="Version">7.0.15</elem>
+<elem key="Operating System">Linux 6.18.44-fc-v880 x86_64</elem>
+<elem key="Architecture">64 bits</elem>
+<elem key="Process ID">331</elem>
+<elem key="Used CPU (sys)">0.091306</elem>
+<elem key="Used CPU (user)">0.099929</elem>
+<elem key="Connected clients">1</elem>
+<elem key="Connected slaves">0</elem>
+<elem key="Used memory">919.45K</elem>
+<elem key="Role">master</elem>
+<table key="Bind addresses">
+<elem>0.0.0.0</elem>
+</table>
+<table key="Client connections">
+<elem>192.168.56.1</elem>
+</table>
+</script></port>
+<port protocol="tcp" portid="8000"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http-alt" method="table" conf="3"/><script id="http-title" output="Directory listing for /"><elem key="title">Directory listing for /</elem>
+</script><script id="http-headers" output="&#xa;  Server: SimpleHTTP/0.6 Python/3.13.18&#xa;  Date: Mon, 30 Nov 2026 10:27:55 GMT&#xa;  Content-type: text/html; charset=utf-8&#xa;  Content-Length: 277&#xa;  &#xa;  (Request type: HEAD)&#xa;"/></port>
+</ports>
+<times srtt="32" rttvar="1214" to="100000"/>
+</host>
+<runstats><finished time="1796034483" timestr="Mon Nov 30 07:28:03 2026" summary="Nmap done at Mon Nov 30 07:28:03 2026; 1 IP address (1 host up) scanned in 8.62 seconds" elapsed="8.62" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

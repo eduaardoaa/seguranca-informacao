@@ -1,0 +1,141 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 07:26:09 2026 as: nmap -sV -sC -O -n -Pn -p 21,22,80,5000,6379,8000 --reason -oA /tmp/teste_zip/entrega3/evidencias/antes/3_servicos_versoes 192.168.56.10
+Nmap scan report for 192.168.56.10
+Host is up, received arp-response (0.00012s latency).
+
+PORT     STATE SERVICE REASON         VERSION
+21/tcp   open  ftp     syn-ack ttl 64 vsftpd 3.0.5
+| ftp-syst: 
+|   STAT: 
+| FTP server status:
+|      Connected to 192.168.56.1
+|      Logged in as ftp
+|      TYPE: ASCII
+|      No session bandwidth limit
+|      Session timeout in seconds is 300
+|      Control connection is plain text
+|      Data connections will be plain text
+|      At session startup, client count was 4
+|      vsFTPd 3.0.5 - secure, fast, stable
+|_End of status
+| ftp-anon: Anonymous FTP login allowed (FTP code 230)
+|_-rw-r--r--    1 0        0              44 Nov 30 10:26 LEIA-ME.txt
+22/tcp   open  ssh     syn-ack ttl 64 OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 33:10:f6:42:f9:2a:dd:07:fa:a6:b3:d6:a3:23:3b:5e (ECDSA)
+|_  256 64:2f:57:2c:27:11:b6:95:4f:4b:eb:92:ee:0f:ba:61 (ED25519)
+80/tcp   open  http    syn-ack ttl 64 nginx 1.24.0 (Ubuntu)
+|_http-server-header: nginx/1.24.0 (Ubuntu)
+|_http-title: Welcome to nginx!
+5000/tcp open  upnp?   syn-ack ttl 64
+| fingerprint-strings: 
+|   GetRequest: 
+|     HTTP/1.1 200 OK
+|     Server: Werkzeug/3.1.9 Python/3.13.18
+|     Date: Mon, 30 Nov 2026 10:26:16 GMT
+|     Content-Type: text/html; charset=utf-8
+|     Content-Length: 109
+|     Connection: close
+|     <h1>Portal de Homologa
+|     o</h1><p>Ambiente de testes do Projeto Integrador - Seguran
+|     Informa
+|     o.</p>
+|   HTTPOptions: 
+|     HTTP/1.1 200 OK
+|     Server: Werkzeug/3.1.9 Python/3.13.18
+|     Date: Mon, 30 Nov 2026 10:26:31 GMT
+|     Content-Type: text/html; charset=utf-8
+|     Allow: HEAD, GET, OPTIONS
+|     Content-Length: 0
+|     Connection: close
+|   Help: 
+|     HTTP/1.1 400 Bad request syntax ('HELP')
+|     Server: Werkzeug/3.1.9 Python/3.13.18
+|     Date: Mon, 30 Nov 2026 10:26:41 GMT
+|     Connection: close
+|     Content-Type: text/html;charset=utf-8
+|     Content-Length: 359
+|     <!DOCTYPE HTML>
+|     <html lang="en">
+|     <head>
+|     <meta charset="utf-8">
+|     <title>Error response</title>
+|     </head>
+|     <body>
+|     <h1>Error response</h1>
+|     <p>Error code: 400</p>
+|     <p>Message: Bad request syntax ('HELP').</p>
+|     <p>Error code explanation: 400 - Bad request syntax or unsupported method.</p>
+|     </body>
+|     </html>
+|   RTSPRequest: 
+|     HTTP/1.1 400 Bad request version ('RTSP/1.0')
+|     Server: Werkzeug/3.1.9 Python/3.13.18
+|     Date: Mon, 30 Nov 2026 10:26:16 GMT
+|     Connection: close
+|     Content-Type: text/html;charset=utf-8
+|     Content-Length: 364
+|     <!DOCTYPE HTML>
+|     <html lang="en">
+|     <head>
+|     <meta charset="utf-8">
+|     <title>Error response</title>
+|     </head>
+|     <body>
+|     <h1>Error response</h1>
+|     <p>Error code: 400</p>
+|     <p>Message: Bad request version ('RTSP/1.0').</p>
+|     <p>Error code explanation: 400 - Bad request syntax or unsupported method.</p>
+|     </body>
+|_    </html>
+6379/tcp open  redis   syn-ack ttl 64 Redis key-value store 7.0.15
+8000/tcp open  http    syn-ack ttl 64 SimpleHTTPServer 0.6 (Python 3.13.18)
+|_http-title: Directory listing for /
+|_http-server-header: SimpleHTTP/0.6 Python/3.13.18
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port5000-TCP:V=7.94SVN%I=7%D=11/30%Time=6B0D4F48%P=x86_64-pc-linux-gnu%
+SF:r(GetRequest,11C,"HTTP/1\.1\x20200\x20OK\r\nServer:\x20Werkzeug/3\.1\.9
+SF:\x20Python/3\.13\.18\r\nDate:\x20Mon,\x2030\x20Nov\x202026\x2010:26:16\
+SF:x20GMT\r\nContent-Type:\x20text/html;\x20charset=utf-8\r\nContent-Lengt
+SF:h:\x20109\r\nConnection:\x20close\r\n\r\n<h1>Portal\x20de\x20Homologa\x
+SF:c3\xa7\xc3\xa3o</h1><p>Ambiente\x20de\x20testes\x20do\x20Projeto\x20Int
+SF:egrador\x20-\x20Seguran\xc3\xa7a\x20da\x20Informa\xc3\xa7\xc3\xa3o\.</p
+SF:>")%r(RTSPRequest,238,"HTTP/1\.1\x20400\x20Bad\x20request\x20version\x2
+SF:0\('RTSP/1\.0'\)\r\nServer:\x20Werkzeug/3\.1\.9\x20Python/3\.13\.18\r\n
+SF:Date:\x20Mon,\x2030\x20Nov\x202026\x2010:26:16\x20GMT\r\nConnection:\x2
+SF:0close\r\nContent-Type:\x20text/html;charset=utf-8\r\nContent-Length:\x
+SF:20364\r\n\r\n<!DOCTYPE\x20HTML>\n<html\x20lang=\"en\">\n\x20\x20\x20\x2
+SF:0<head>\n\x20\x20\x20\x20\x20\x20\x20\x20<meta\x20charset=\"utf-8\">\n\
+SF:x20\x20\x20\x20\x20\x20\x20\x20<title>Error\x20response</title>\n\x20\x
+SF:20\x20\x20</head>\n\x20\x20\x20\x20<body>\n\x20\x20\x20\x20\x20\x20\x20
+SF:\x20<h1>Error\x20response</h1>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Erro
+SF:r\x20code:\x20400</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Message:\x20B
+SF:ad\x20request\x20version\x20\('RTSP/1\.0'\)\.</p>\n\x20\x20\x20\x20\x20
+SF:\x20\x20\x20<p>Error\x20code\x20explanation:\x20400\x20-\x20Bad\x20requ
+SF:est\x20syntax\x20or\x20unsupported\x20method\.</p>\n\x20\x20\x20\x20</b
+SF:ody>\n</html>\n")%r(HTTPOptions,C8,"HTTP/1\.1\x20200\x20OK\r\nServer:\x
+SF:20Werkzeug/3\.1\.9\x20Python/3\.13\.18\r\nDate:\x20Mon,\x2030\x20Nov\x2
+SF:02026\x2010:26:31\x20GMT\r\nContent-Type:\x20text/html;\x20charset=utf-
+SF:8\r\nAllow:\x20HEAD,\x20GET,\x20OPTIONS\r\nContent-Length:\x200\r\nConn
+SF:ection:\x20close\r\n\r\n")%r(Help,22E,"HTTP/1\.1\x20400\x20Bad\x20reque
+SF:st\x20syntax\x20\('HELP'\)\r\nServer:\x20Werkzeug/3\.1\.9\x20Python/3\.
+SF:13\.18\r\nDate:\x20Mon,\x2030\x20Nov\x202026\x2010:26:41\x20GMT\r\nConn
+SF:ection:\x20close\r\nContent-Type:\x20text/html;charset=utf-8\r\nContent
+SF:-Length:\x20359\r\n\r\n<!DOCTYPE\x20HTML>\n<html\x20lang=\"en\">\n\x20\
+SF:x20\x20\x20<head>\n\x20\x20\x20\x20\x20\x20\x20\x20<meta\x20charset=\"u
+SF:tf-8\">\n\x20\x20\x20\x20\x20\x20\x20\x20<title>Error\x20response</titl
+SF:e>\n\x20\x20\x20\x20</head>\n\x20\x20\x20\x20<body>\n\x20\x20\x20\x20\x
+SF:20\x20\x20\x20<h1>Error\x20response</h1>\n\x20\x20\x20\x20\x20\x20\x20\
+SF:x20<p>Error\x20code:\x20400</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Mes
+SF:sage:\x20Bad\x20request\x20syntax\x20\('HELP'\)\.</p>\n\x20\x20\x20\x20
+SF:\x20\x20\x20\x20<p>Error\x20code\x20explanation:\x20400\x20-\x20Bad\x20
+SF:request\x20syntax\x20or\x20unsupported\x20method\.</p>\n\x20\x20\x20\x2
+SF:0</body>\n</html>\n");
+MAC Address: 42:F0:B6:F4:0A:FB (Unknown)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Aggressive OS guesses: Linux 5.3 - 5.4 (97%), Linux 3.2 (95%), Linux 3.1 (95%), AXIS 210A or 211 Network Camera (Linux 2.6.17) (95%), Linux 3.2 - 4.9 (94%), Linux 2.6.32 - 3.10 (93%), Linux 4.15 - 5.8 (93%), ASUS RT-N56U WAP (Linux 3.4) (93%), Linux 3.16 (93%), Linux 2.6.32 (93%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 1 hop
+Service Info: OSs: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Nov 30 07:27:46 2026 -- 1 IP address (1 host up) scanned in 96.67 seconds
