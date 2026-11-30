@@ -1,0 +1,13 @@
+# Versões ANTIGAS com CVEs conhecidos — usadas para demonstrar a auditoria
+# NÃO instale este arquivo em produção
+#
+# CVEs identificados:
+#   Flask 2.0.1    → CVE-2023-30861  (Alto)   cookie de sessão vaza via resposta 304
+#   Werkzeug 2.0.1 → CVE-2023-25577  (Alto)   DoS via cabeçalho multipart malformado
+#   Werkzeug 2.0.1 → CVE-2023-46136  (Alto)   DoS via parsing de Content-Type
+#   Jinja2 3.0.1   → CVE-2024-22195  (Médio)  XSS via atributos HTML não escapados
+#
+# Auditoria: pip install pip-audit && pip-audit -r requirements_vulneravel.txt
+Flask==2.0.1
+Werkzeug==2.0.1
+Jinja2==3.0.1

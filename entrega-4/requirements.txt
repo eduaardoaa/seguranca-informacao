@@ -1,0 +1,7 @@
+# Dependências auditadas — versões mínimas sem CVEs conhecidos
+# Instale com: pip install -r requirements.txt
+# Audite periodicamente com: pip-audit -r requirements.txt
+Flask>=3.0.3
+Werkzeug>=3.0.6
+Jinja2>=3.1.4
+python-dotenv>=1.0.1

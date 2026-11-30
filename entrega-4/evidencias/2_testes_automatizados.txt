@@ -1,0 +1,58 @@
+test_seguro_arquivo_inexistente_na_raiz_publica (test_correcoes.TestPathTraversal)
+Versão corrigida lança FileNotFoundError para arquivo que não existe na raiz. ...   →  Versão corrigida lança FileNotFoundError para arquivo que não exi ok
+PASSOU  0.00s
+test_seguro_bloqueia_duplo_ponto_codificado (test_correcoes.TestPathTraversal)
+Versão corrigida bloqueia variações de path traversal. ...   →  Versão corrigida bloqueia variações de path traversal.            ok
+PASSOU  0.00s
+test_seguro_bloqueia_path_absoluto (test_correcoes.TestPathTraversal)
+Versão corrigida bloqueia path absoluto que sai da raiz. ...   →  Versão corrigida bloqueia path absoluto que sai da raiz.          ok
+PASSOU  0.00s
+test_seguro_bloqueia_traversal (test_correcoes.TestPathTraversal)
+Versão corrigida lança PermissionError ao tentar path traversal. ...   →  Versão corrigida lança PermissionError ao tentar path traversal.  ok
+PASSOU  0.00s
+test_seguro_le_arquivo_publico (test_correcoes.TestPathTraversal)
+Versão corrigida consegue ler arquivo dentro da pasta pública. ...   →  Versão corrigida consegue ler arquivo dentro da pasta pública.    ok
+PASSOU  0.00s
+test_vulneravel_le_arquivo_publico (test_correcoes.TestPathTraversal)
+Versão vulnerável consegue ler arquivo dentro da pasta pública. ...   →  Versão vulnerável consegue ler arquivo dentro da pasta pública.   ok
+PASSOU  0.00s
+test_vulneravel_permite_traversal (test_correcoes.TestPathTraversal)
+Versão vulnerável lê arquivo privado via path traversal. ...   →  Versão vulnerável lê arquivo privado via path traversal.          ok
+PASSOU  0.00s
+test_banco_tem_exatamente_tres_registros (test_correcoes.TestSQLInjection)
+O banco de demo tem exatamente 3 usuários fictícios. ...   →  O banco de demo tem exatamente 3 usuários fictícios.              ok
+PASSOU  0.00s
+test_consulta_legitima_segura_retorna_usuario (test_correcoes.TestSQLInjection)
+Busca legítima na versão corrigida ainda funciona corretamente. ...   →  Busca legítima na versão corrigida ainda funciona corretamente.   ok
+PASSOU  0.00s
+test_consulta_legitima_vulneravel_retorna_usuario (test_correcoes.TestSQLInjection)
+Busca legítima na versão vulnerável retorna o usuário correto. ...   →  Busca legítima na versão vulnerável retorna o usuário correto.    ok
+PASSOU  0.00s
+test_injecao_drop_table_seguro (test_correcoes.TestSQLInjection)
+DROP TABLE via injeção não afeta o banco na versão corrigida. ...   →  DROP TABLE via injeção não afeta o banco na versão corrigida.     ok
+PASSOU  0.00s
+test_injecao_segura_retorna_vazio (test_correcoes.TestSQLInjection)
+SQL Injection na versão corrigida retorna lista vazia. ...   →  SQL Injection na versão corrigida retorna lista vazia.            ok
+PASSOU  0.00s
+test_injecao_vulneravel_extrai_todos_os_registros (test_correcoes.TestSQLInjection)
+SQL Injection na versão vulnerável extrai todos os 3 registros. ...   →  SQL Injection na versão vulnerável extrai todos os 3 registros.   ok
+PASSOU  0.00s
+test_segredo_seguro_falha_sem_variavel (test_correcoes.TestSegredoHardcoded)
+Versão corrigida lança EnvironmentError se a variável não estiver definida. ...   →  Versão corrigida lança EnvironmentError se a variável não estiver ok
+PASSOU  0.00s
+test_segredo_seguro_ignora_string_vazia (test_correcoes.TestSegredoHardcoded)
+Variável definida mas vazia deve continuar gerando EnvironmentError. ...   →  Variável definida mas vazia deve continuar gerando EnvironmentErr ok
+PASSOU  0.00s
+test_segredo_seguro_le_do_ambiente (test_correcoes.TestSegredoHardcoded)
+Versão corrigida lê o valor definido na variável de ambiente. ...   →  Versão corrigida lê o valor definido na variável de ambiente.     ok
+PASSOU  0.00s
+test_segredo_vulneravel_e_string_fixa (test_correcoes.TestSegredoHardcoded)
+O segredo vulnerável é uma constante previsível no código. ...   →  O segredo vulnerável é uma constante previsível no código.        ok
+PASSOU  0.00s
+test_segredo_vulneravel_nao_muda_entre_chamadas (test_correcoes.TestSegredoHardcoded)
+O segredo vulnerável é sempre idêntico — sem aleatoriedade. ...   →  O segredo vulnerável é sempre idêntico — sem aleatoriedade.       ok
+PASSOU  0.00s
+----------------------------------------------------------------------
+Ran 18 tests in 0.003s
+
+OK

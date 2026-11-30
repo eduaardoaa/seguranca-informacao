@@ -1,0 +1,6 @@
+# CREDENCIAIS FICTÍCIAS — apenas para demonstração do laboratório
+DB_HOST=192.168.56.10
+DB_USER=root
+DB_PASS=P@ssw0rd!2026
+API_KEY=sk-proj-XXXXXXXXXXXXXXXXXXXXXXXX
+JWT_SECRET=jwt-secreto-nao-compartilhe

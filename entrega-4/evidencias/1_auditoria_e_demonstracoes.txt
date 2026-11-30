@@ -1,0 +1,46 @@
+=== EVIDÊNCIA 1 — Auditoria de Dependências ===
+
+Arquivo: requirements_vulneravel.txt
+
+Pacote          Versão    CVE                   Risco    Descrição
+-------------------------------------------------------------------------------------
+Flask           2.0.1      CVE-2023-30861         Alto     Cookie de sessão vaza via resposta 304
+Werkzeug        2.0.1      CVE-2023-25577         Alto     DoS via cabeçalho multipart malformado
+Werkzeug        2.0.1      CVE-2023-46136         Alto     DoS via parsing de Content-Type
+Jinja2          3.0.1      CVE-2024-22195         Médio    XSS via atributos HTML não escapados
+
+Total: 4 CVEs em 3 pacotes (3 de risco ALTO, 1 de risco MÉDIO)
+
+Correção aplicada: requirements.txt com versões atuais:
+  Flask>=3.0.3, Werkzeug>=3.0.6, Jinja2>=3.1.4, python-dotenv>=1.0.1
+
+=== SQL Injection — Demonstração ===
+
+Entrada maliciosa: ' OR '1'='1
+
+VULNERÁVEL (concatenação):
+  (1, 'admin', 'administrador')
+  (2, 'alice', 'operador')
+  (3, 'bob', 'leitura')
+→ 3 registros vazados (esperava 0)
+
+CORRIGIDO (query parametrizada):
+  []
+→ 0 registros retornados (proteção funcionando)
+
+=== Path Traversal — Demonstração ===
+
+Entrada maliciosa: ../privado/credenciais.txt
+
+VULNERÁVEL (sem validação):
+  # CREDENCIAIS FICTÍCIAS — apenas para demonstração do laboratório
+  DB_HOST=192.168.56.10
+  DB_USER=root
+  DB_PASS=P@ssw0rd!2026
+  API_KEY=sk-proj-XXXXXXXXXXXXXXXXXXXXXXXX
+  JWT_SECRET=jwt-secreto-nao-compartilhe
+→ Arquivo privado lido com sucesso pelo atacante
+
+CORRIGIDO (safe_join):
+  PermissionError: Acesso negado: '../privado/credenciais.txt' aponta fora de 'publico/'.
+→ Acesso negado antes de abrir o arquivo
